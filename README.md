@@ -55,10 +55,9 @@ Machine Learning Engineering, Generative AI, Agentic AI, NLP, MLOps, and scalabl
 
 ### 📫 Connect With Me
 
-- 📧 Email: zahraalimoradi72@gmail.com
-- 💼 LinkedIn: [Connect with me]([YOUR_LINKEDIN_URL](https://ir.linkedin.com/in/zahra-alimoradi-137193ba))
+- 📧 Email: [zahraalimoradi72@gmail.com](mailto:zahraalimoradi72@gmail.com)
+- 💼 LinkedIn: [Connect with me](https://ir.linkedin.com/in/zahra-alimoradi-137193ba)
 - 🐙 GitHub: [@zahra-alimoradi](https://github.com/zahra-alimoradi)
-
 ---
 
 *Turning data into intelligence through research, engineering, and continuous learning.*
